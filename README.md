@@ -12,10 +12,9 @@ Choice accuracy rises from `0.4960` at zero coherence to `0.8010` at `0.064` coh
 - **Runner & plotting (`scripts/run_circuit01.py`)**: Executes the Julia solver and saves `results/psychometric_chronometric.csv`, `results/bifurcation_2d_grid.csv`, and `figures/circuit01_wong_wang_bifurcation.png`.
 - **Verification gate (`tests/verify_circuit01.py`)**: Checks near-chance accuracy at zero coherence, high accuracy at peak coherence, monotonic accuracy/RT trends across coherence, and strong asymmetry emergence at high recurrent excitation.
 
-## Reference & AI-Use Disclosure
+## Reference
 
-- **Reference**: Wong, K.-F., & Wang, X.-J. (2006). A recurrent network mechanism of time integration in perceptual decisions. *Journal of Neuroscience*, 26(4), 1314–1328.
-- **AI-use disclosure**: Simulated benchmark code, verification scripts, and documentation were drafted with AI assistance and verified locally by execution and automated assertions.
+- Wong, K.-F., & Wang, X.-J. (2006). A recurrent network mechanism of time integration in perceptual decisions. *Journal of Neuroscience*, 26(4), 1314–1328.
 
 ## Reproducibility
 
